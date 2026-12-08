@@ -11,7 +11,7 @@ npm install
 npx hexo server
 ```
 
-浏览器打开 <http://localhost:4000>。修改文章或主题配置后刷新即可生效。
+浏览器打开 <http://localhost:4000/blog/>。修改文章或主题配置后刷新即可生效。
 
 ```bash
 npx hexo clean && npx hexo generate   # 生成静态文件到 public/
