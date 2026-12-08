@@ -1,6 +1,6 @@
 # 我的博客
 
-基于 [Hexo](https://hexo.io/) + [NexT](https://theme-next.js.org/) 的个人博客，使用 GitHub Actions 自动构建并发布到 GitHub Pages。
+基于 [Hexo](https://hexo.io/) + [Cyan Style](https://github.com/wizardforcel/hexo-theme-cyanstyle) 的个人博客（复刻 2021 年旧站主题），使用 GitHub Actions 自动构建并发布到 GitHub Pages。
 
 ## 本地运行
 
@@ -43,7 +43,7 @@ categories:
 ```text
 .
 ├── _config.yml              # 站点配置（标题、作者、URL、部署方式）
-├── _config.next.yml         # NexT 主题配置（菜单、外观、搜索等）
+├── _config.cyanstyle.yml    # Cyan Style 主题配置（菜单、侧栏等）
 ├── scaffolds/               # 新文章模板
 ├── source/
 │   ├── _posts/              # 文章
@@ -109,16 +109,15 @@ git push
 ## 需要替换的占位符
 
 - `_config.yml`：`title`、`subtitle`（当前为“我的博客 / 记录技术与生活”）
-- `source/about/index.md`：个人介绍
-- `source/images/avatar.svg`、`source/images/favicon.svg`：头像和图标
+- `source/about/index.md`：个人介绍（当前不在顶部菜单中，可直接访问 `/blog/about/`）
 - `url`、`deploy.repo`、`social.GitHub` 已指向 `qingxuanying`，仓库改名时需同步修改
 
 ## 已启用的功能
 
-- NexT Gemini 方案，默认跟随系统深色模式
-- 本地搜索（`hexo-generator-searchdb`）
-- 阅读进度条、返回顶部、文章目录
-- 自定义头像与 favicon（纯 SVG，无外部依赖）
+- Cyan Style 经典双栏布局，深色背景，移动端响应式
+- 首页一言（hitokoto）
+- 侧栏搜索 + 近期文章
+- 文章分享、代码高亮
 - GitHub Actions 自动部署
 
 ## 常用命令

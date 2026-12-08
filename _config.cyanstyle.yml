@@ -1,0 +1,27 @@
+# Header
+menu:
+  Home: /
+  Archives: /archives
+
+# 留空则显示一言（hitokoto）
+subtitle:
+
+# Content
+excerpt_link: More
+prev: Prev
+next: Next
+reply: Reply
+share: Share
+fancybox: true
+
+# Sidebar
+# widgets 列表在主题 _config.yml 中维护（Hexo 对数组做合并去重，不能在这里覆盖）
+
+# Miscellaneous
+google_analytics:
+duoshuo_shortname:
+rss:
+google_site_verification:
+baidu_site_verification:
+favicon:
+music:
