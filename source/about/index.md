@@ -17,7 +17,6 @@ date: 2026-12-08 11:00:00
 
 ## 联系方式
 
-- GitHub：<https://github.com/yourname>
-- 邮箱：<mailto:you@example.com>
+- GitHub：<https://github.com/qingxuanying>
 
 > 以上信息记得换成你自己的。

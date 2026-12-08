@@ -10,7 +10,7 @@ keywords:
   - Hexo
   - GitHub Pages
   - 博客
-author: 博主
+author: qingxuanying
 language: zh-CN
 timezone: Asia/Shanghai
 
@@ -19,7 +19,7 @@ timezone: Asia/Shanghai
 ## 部署到 https://<username>.github.io/<repo> 时：
 ##   url: https://<username>.github.io/<repo>
 ##   root: /<repo>/
-url: https://yourname.github.io
+url: https://qingxuanying.github.io
 root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:
@@ -117,6 +117,6 @@ search:
 ## 推荐用 .github/workflows/pages.yml 自动部署；启用下方配置后也可 `hexo deploy`
 deploy:
   type: git
-  repo: git@github.com:yourname/yourname.github.io.git
+  repo: git@github.com:qingxuanying/qingxuanying.github.io.git
   branch: gh-pages
   message: 'Site updated: {{ now("YYYY-MM-DD HH:mm:ss") }}'

@@ -66,18 +66,18 @@ categories:
 
 **子路径部署时 `root` 必须带仓库名，且前后都有斜杠**，否则 CSS、JS 和站内链接会全部失效。
 
-同时把 `_config.yml` 中 `deploy.repo` 的 `yourname` 替换成你的 GitHub 用户名、仓库名。
+当前项目已按 `qingxuanying/qingxuanying.github.io`（用户主页仓库）配置好。若仓库改名或改为子路径部署，记得同步修改 `url`、`root` 和 `deploy.repo`。
 
-### 2. 创建 GitHub 仓库并推送
+### 2. 推送到 GitHub
 
-在 GitHub 新建空仓库（不要勾选 README）。本目录已经初始化 Git 并完成首次提交，添加远程仓库后直接推送即可：
+仓库 `qingxuanying/qingxuanying.github.io` 已存在，本地也已初始化并提交。添加远程后直接推送：
 
 ```bash
-git remote add origin git@github.com:<username>/<repo>.git
+git remote add origin git@github.com:qingxuanying/qingxuanying.github.io.git
 git push -u origin main
 ```
 
-如果是在另一台机器上从零开始，才需要先 `git init -b main && git add . && git commit -m "init"`。
+> GitHub 已不再接受账户密码做 Git 推送，需要配置 SSH key 或 Personal Access Token。首次推送时按提示完成认证即可，**不要把密码写进命令、URL 或配置文件**。
 
 没有 SSH key 的话，先在 GitHub 添加公钥，或改用 HTTPS 地址 + Personal Access Token。
 
@@ -105,10 +105,10 @@ git push
 
 ## 需要替换的占位符
 
-- `_config.yml`：`title`、`subtitle`、`author`、`url`、`root`、`deploy.repo`
-- `_config.next.yml`：`social.GitHub` 里的 `yourname`
-- `source/about/index.md`：GitHub 与邮箱
-- `source/images/avatar.svg`、`source/images/favicon.svg`：可替换成自己的头像和图标
+- `_config.yml`：`title`、`subtitle`（当前为“我的博客 / 记录技术与生活”）
+- `source/about/index.md`：个人介绍
+- `source/images/avatar.svg`、`source/images/favicon.svg`：头像和图标
+- `url`、`deploy.repo`、`social.GitHub` 已指向 `qingxuanying`，仓库改名时需同步修改
 
 ## 已启用的功能
 
