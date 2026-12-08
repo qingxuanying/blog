@@ -9,7 +9,7 @@ categories:
 
 欢迎来到我的博客。
 
-这个站点由 [Hexo](https://hexo.io/) 生成，使用 [NexT](https://theme-next.js.org/) 主题，托管在 GitHub Pages 上。写下一篇文章只需要一个 Markdown 文件，剩下的构建和发布交给 GitHub Actions。
+这个站点由 [Hexo](https://hexo.io/) 生成，使用 [Cyan Style](https://github.com/wizardforcel/hexo-theme-cyanstyle) 主题，托管在 GitHub Pages 上。写下一篇文章只需要一个 Markdown 文件，剩下的构建和发布交给 GitHub Actions。
 
 <!-- more -->
 
