@@ -11,6 +11,8 @@ categories:
 
 这个站点由 [Hexo](https://hexo.io/) 生成，使用 [NexT](https://theme-next.js.org/) 主题，托管在 GitHub Pages 上。写下一篇文章只需要一个 Markdown 文件，剩下的构建和发布交给 GitHub Actions。
 
+<!-- more -->
+
 这里计划记录三类内容：
 
 - **技术笔记**：折腾过的工具、踩过的坑，以及最后是怎么解决的；

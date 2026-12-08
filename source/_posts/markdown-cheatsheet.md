@@ -10,6 +10,8 @@ categories:
 
 Hexo 的文章就是普通 Markdown 文件。这里放一份常用语法清单，方便写东西时随手查。
 
+<!-- more -->
+
 ## 标题
 
 ```markdown

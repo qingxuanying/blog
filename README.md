@@ -70,15 +70,14 @@ categories:
 
 ### 2. 创建 GitHub 仓库并推送
 
-在 GitHub 新建空仓库（不要勾选 README），然后：
+在 GitHub 新建空仓库（不要勾选 README）。本目录已经初始化 Git 并完成首次提交，添加远程仓库后直接推送即可：
 
 ```bash
-git init -b main
-git add .
-git commit -m "chore: init Hexo blog"
 git remote add origin git@github.com:<username>/<repo>.git
 git push -u origin main
 ```
+
+如果是在另一台机器上从零开始，才需要先 `git init -b main && git add . && git commit -m "init"`。
 
 没有 SSH key 的话，先在 GitHub 添加公钥，或改用 HTTPS 地址 + Personal Access Token。
 
@@ -89,6 +88,8 @@ git push -u origin main
 - **Source** 选择 **GitHub Actions**；
 - 推送后到 **Actions** 标签页确认 `Deploy Hexo site to Pages` 运行成功；
 - 完成后访问 `https://<username>.github.io`（或子路径）。
+
+> 如果第一次推送时 Pages 还没开启，`deploy` 步骤会失败。开启 Pages 后到 Actions 里点 **Re-run all jobs** 重新运行即可。
 
 > 免费账号需要把仓库设为 **Public**，私有仓库的 Pages 发布需要付费套餐。
 

@@ -13,6 +13,8 @@ categories:
 
 这篇文章记录从零搭建的完整过程，也顺便当作这个站点的“建站说明”。
 
+<!-- more -->
+
 ## 方案概览
 
 整体链路很短：
@@ -280,6 +282,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
 
       - name: Setup Node
         uses: actions/setup-node@v4
