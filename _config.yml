@@ -19,8 +19,8 @@ timezone: Asia/Shanghai
 ## 部署到 https://<username>.github.io/<repo> 时：
 ##   url: https://<username>.github.io/<repo>
 ##   root: /<repo>/
-url: https://qingxuanying.github.io
-root: /
+url: https://qingxuanying.github.io/blog
+root: /blog/
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -117,6 +117,6 @@ search:
 ## 推荐用 .github/workflows/pages.yml 自动部署；启用下方配置后也可 `hexo deploy`
 deploy:
   type: git
-  repo: git@github.com:qingxuanying/qingxuanying.github.io.git
+  repo: git@github.com:qingxuanying/blog.git
   branch: gh-pages
   message: 'Site updated: {{ now("YYYY-MM-DD HH:mm:ss") }}'

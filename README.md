@@ -66,28 +66,31 @@ categories:
 
 **子路径部署时 `root` 必须带仓库名，且前后都有斜杠**，否则 CSS、JS 和站内链接会全部失效。
 
-当前项目已按 `qingxuanying/qingxuanying.github.io`（用户主页仓库）配置好。若仓库改名或改为子路径部署，记得同步修改 `url`、`root` 和 `deploy.repo`。
+本项目按**项目仓库 + 子路径**部署：新仓库 `blog`，地址为 `https://qingxuanying.github.io/blog/`，旧站 `qingxuanying.github.io` 保留在根路径不受影响。已配置：
+
+- `url: https://qingxuanying.github.io/blog`
+- `root: /blog/`
+- `deploy.repo: git@github.com:qingxuanying/blog.git`
+
+若之后更换仓库名，记得同步修改这三处。
 
 ### 2. 推送到 GitHub
 
-仓库 `qingxuanying/qingxuanying.github.io` 已存在，本地也已初始化并提交。添加远程后直接推送：
+先在 GitHub 新建一个**空仓库** `blog`（Public，不要勾选 README），然后确认服务器上的 SSH 公钥已添加到 GitHub。远程 `origin` 已配置为 `git@github.com:qingxuanying/blog.git`，直接推送：
 
 ```bash
-git remote add origin git@github.com:qingxuanying/qingxuanying.github.io.git
 git push -u origin main
 ```
 
-> GitHub 已不再接受账户密码做 Git 推送，需要配置 SSH key 或 Personal Access Token。首次推送时按提示完成认证即可，**不要把密码写进命令、URL 或配置文件**。
-
-没有 SSH key 的话，先在 GitHub 添加公钥，或改用 HTTPS 地址 + Personal Access Token。
+> GitHub 已不再接受账户密码做 Git 推送，本项目使用 SSH key 认证。**不要把密码写进命令、URL 或配置文件。**
 
 ### 3. 开启 Pages
 
-仓库 → **Settings → Pages → Build and deployment**：
+仓库 `blog` → **Settings → Pages → Build and deployment**：
 
 - **Source** 选择 **GitHub Actions**；
 - 推送后到 **Actions** 标签页确认 `Deploy Hexo site to Pages` 运行成功；
-- 完成后访问 `https://<username>.github.io`（或子路径）。
+- 完成后访问 `https://qingxuanying.github.io/blog/`。
 
 > 如果第一次推送时 Pages 还没开启，`deploy` 步骤会失败。开启 Pages 后到 Actions 里点 **Re-run all jobs** 重新运行即可。
 
